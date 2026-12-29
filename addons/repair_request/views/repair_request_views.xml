@@ -63,4 +63,14 @@
     <menuitem id="repair_request_menu" name="Repair Requests"/>
     <menuitem id="repair_request_menu_all" name="All Requests"
               parent="repair_request_menu" action="repair_request_action"/>
+
+        <record id="device_action" model="ir.actions.act_window">
+        <field name="name">Devices</field>
+        <field name="res_model">repair_request.device</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <menuitem id="device_menu" name="Devices"
+              parent="repair_request_menu"
+              action="device_action"/>
 </odoo>
