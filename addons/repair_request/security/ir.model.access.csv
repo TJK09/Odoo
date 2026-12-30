@@ -1,3 +1,4 @@
 id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
 access_repair_request,repair.request,model_repair_request,base.group_user,1,1,1,1
 access_repair_request_device,repair_request.device,model_repair_request_device,base.group_user,1,1,1,1
+

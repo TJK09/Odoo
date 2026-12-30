@@ -41,6 +41,7 @@
                         <group>
                             <field name="customer_id" widget="many2one_avatar"
                                    placeholder="Select a customer..."/>
+                                   <field name="device_id"/>
                         </group>
                     </group>
                     <notebook>
@@ -73,4 +74,29 @@
     <menuitem id="device_menu" name="Devices"
               parent="repair_request_menu"
               action="device_action"/>
+    <record id="device_form" model="ir.ui.view">
+    <field name="name">repair_request.device.form</field>
+    <field name="model">repair_request.device</field>
+    <field name="arch" type="xml">
+        <form>
+            <sheet>
+                <group>
+                    <field name="name"/>
+                    <field name="brand"/>
+                    <field name="serial_number"/>
+                </group>
+                <notebook>
+                    <page string="Repair History">
+                        <field name="repair_ids" readonly="1">
+                            <list>
+                                <field name="name"/>
+                                <field name="state"/>
+                            </list>
+                        </field>
+                    </page>
+                </notebook>
+            </sheet>
+        </form>
+    </field>
+</record>
 </odoo>
